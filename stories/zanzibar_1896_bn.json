@@ -1,0 +1,36 @@
+{
+  "slug": "zanzibar_1896_bn",
+  "title": "ইতিহাসের সবচেয়ে ছোট যুদ্ধ",
+  "hook_badge": "৩৮ মিনিটের যুদ্ধ!",
+  "language": "bn",
+  "voice": "bn-BD-PradeepNeural",
+  "rate": "+4%",
+  "pitch": "-1Hz",
+  "bgm": true,
+  "scenes": [
+    {
+      "narration": "১৮৯৬ সালের আগস্টে তিনটি ব্রিটিশ যুদ্ধজাহাজ জাঞ্জিবারের রাজপ্রাসাদের সামনে দাঁড়িয়ে নতুন সুলতানকে মাত্র এক ঘণ্টার সময় দেয়।",
+      "image": "assets/zanzibar/scene1_ships.jpg",
+      "visual_prompt": "Three 1896 British warships facing an ornate white coastal palace in Zanzibar at dawn",
+      "motion": "zoom_in"
+    },
+    {
+      "narration": "কিন্তু সুলতান আত্মসমর্পণ করতে রাজি হলেন না। তিনি প্রাসাদের রক্ষী, পুরোনো কামান আর নিজের কাঠের জাহাজ নিয়ে প্রস্তুত হয়ে গেলেন।",
+      "image": "assets/zanzibar/scene2_palace.jpg",
+      "visual_prompt": "Sultan standing on a coral-stone balcony overlooking palace guards and a brass cannon",
+      "motion": "pan_right"
+    },
+    {
+      "narration": "সকাল নয়টা দুই মিনিটে ব্রিটিশ জাহাজ থেকে গোলাবর্ষণ শুরু হয়। কয়েক মিনিটের মধ্যেই প্রাসাদ ভেঙে পড়ে আর রাজকীয় জাহাজে আগুন ধরে যায়।",
+      "image": "assets/zanzibar/scene3_cannon.jpg",
+      "visual_prompt": "Naval cannon firing across the harbor toward a burning wooden royal yacht",
+      "motion": "zoom_out"
+    },
+    {
+      "narration": "সকাল নয়টা চল্লিশ মিনিটে প্রাসাদের পতাকা নামিয়ে নেওয়া হয়। মাত্র আটত্রিশ মিনিটেই শেষ হয় ইতিহাসের সবচেয়ে ছোট যুদ্ধ!",
+      "image": "assets/zanzibar/scene4_clock.jpg",
+      "visual_prompt": "Antique brass pocket watch at 9:40 with smoke-hazed palace and lowered flag behind",
+      "motion": "zoom_in"
+    }
+  ]
+}

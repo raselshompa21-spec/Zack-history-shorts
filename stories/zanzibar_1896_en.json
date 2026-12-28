@@ -1,0 +1,36 @@
+{
+  "slug": "zanzibar_1896_en",
+  "title": "The 38-Minute War",
+  "hook_badge": "THE 38-MINUTE WAR",
+  "language": "en",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+6%",
+  "pitch": "-2Hz",
+  "bgm": true,
+  "scenes": [
+    {
+      "narration": "In August 1896, three British warships lined up outside a royal palace in Zanzibar, giving the new Sultan one hour to surrender.",
+      "image": "assets/zanzibar/scene1_ships.jpg",
+      "visual_prompt": "Three 1896 British warships facing an ornate white coastal palace in Zanzibar at dawn",
+      "motion": "zoom_in"
+    },
+    {
+      "narration": "Instead, the Sultan refused. He gathered palace guards, a handful of antique brass cannons, and his lone wooden royal yacht.",
+      "image": "assets/zanzibar/scene2_palace.jpg",
+      "visual_prompt": "Sultan standing on a coral-stone balcony overlooking palace guards and a brass cannon",
+      "motion": "pan_right"
+    },
+    {
+      "narration": "At 9:02 AM, the warships opened fire. Within minutes, the palace was crumbling and the royal yacht went up in flames.",
+      "image": "assets/zanzibar/scene3_cannon.jpg",
+      "visual_prompt": "Naval cannon firing across the harbor toward a burning wooden royal yacht",
+      "motion": "zoom_out"
+    },
+    {
+      "narration": "By 9:40 AM, the palace flag was finally pulled down. The entire war lasted just thirty-eight minutes — the shortest in recorded history.",
+      "image": "assets/zanzibar/scene4_clock.jpg",
+      "visual_prompt": "Antique brass pocket watch at 9:40 with smoke-hazed palace and lowered flag behind",
+      "motion": "zoom_in"
+    }
+  ]
+}
